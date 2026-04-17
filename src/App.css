@@ -1,0 +1,10 @@
+#root {
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(180deg, #fff8cc 0%, #ffe680 100%);
+  font-family: 'Segoe UI', 'Helvetica Neue', sans-serif;
+}

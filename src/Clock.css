@@ -1,0 +1,36 @@
+.Clock {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px);
+
+    padding: 55px 90px;
+    border-radius: 30px;
+
+    box-shadow:
+        0 15px 40px rgba(255, 215, 0, 0.25),
+        0 5px 15px rgba(0, 0, 0, 0.05);
+
+    border: 1px solid rgba(255, 215, 0, 0.3);
+}
+
+.Clock h2 {
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: #c9a400;
+
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.Clock p {
+    font-size: 5rem;
+    font-weight: 200;
+
+    color: #5a4a00;
+    letter-spacing: 5px;
+
+    transition: all 0.3s ease;
+}
